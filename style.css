@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+:root {
+    font-size: 62.5%;
+}
+
+body {
+    font-size: 1.6rem;
+    background: oklch(92% 0.05 210); /* azul pastel */
+    color: oklch(30% 0.1 320); /* roxo suave */
+}
+
+#page {
+    max-width: 120rem;
+    margin-inline: auto;
+}
+
+header {
+    padding-block: 3rem;
+    text-align: center;
+    color: oklch(40% 0.15 320); /* roxo médio */
+}
+
+fieldset {
+    padding: 2rem;
+    border-radius: 1rem;
+    margin-bottom: 3rem;
+    background: oklch(96% 0.03 210); /* azul bem claro */
+    border: 1px solid oklch(70% 0.1 210);
+}
+
+fieldset div {
+    margin-bottom: 1rem;
+}
+
+fieldset div label {
+    display: block;
+    margin-bottom: .5rem;
+    color: oklch(35% 0.12 320);
+}
+
+fieldset div input {
+    padding: 1rem;
+    border-radius: 1rem;
+    border: none;
+    outline: none;
+    color: oklch(30% 0.1 320);
+    background: oklch(98% 0.02 210);
+}
+
+fieldset div input:focus {
+    outline: .2rem solid oklch(60% 0.15 320);
+}
+
+fieldset div input::placeholder {
+    color: oklch(70% 0.05 320);
+}
+
+fieldset div input[type=checkbox],
+fieldset div input[type=radio] {
+    outline: none;
+}
+
+fieldset div input[type=checkbox] + label,
+fieldset div input[type=radio] + label {
+    display: inline;
+}
+
+fieldset div select {
+    padding: 1rem;
+    border-radius: 1rem;
+    outline: none;
+    background: oklch(98% 0.02 210);
+    color: oklch(30% 0.1 320);
+}
+
+button {
+    padding: 1rem;
+    width: 10rem;
+    margin-bottom: 2rem;
+    border-radius: 1rem;
+    border: none;
+    background: oklch(80% 0.2 70); /* laranja pastel */
+    color: #fff;
+    font-weight: 700;
+}
+
+button:hover {
+    cursor: pointer;
+    background: oklch(80.125% 0.14755 76.838);
+    transition: background .4s;
+}
+
+@media(max-width: 60px) {
+    body {
+        padding-inline: 1rem;
+    }
+}
